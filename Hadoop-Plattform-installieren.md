@@ -31,3 +31,9 @@ Anmeldung als "admin" und Assistent zur Desktop-Einrichtung durchlaufen. Über V
 /etc/sodoers.d/admin
 ----
     admin    ALL=(ALL)    ALL
+
+Java 7
+----
+
+Hadoop 2.6
+----
