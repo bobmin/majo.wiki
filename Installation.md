@@ -17,4 +17,6 @@ Festplatte wird erzeugt. Installationsmedium (DVD) einlegen. Virtuelle Maschine 
 * Software-Auswahl + Server mit GUI + Fertig
 * Netzwerk & Hostname + Hostname: vboxmini01 + Fertig
 * Installation starten
-
+* Root-Passwort + (2x Kennwort eingeben) + Fertig
+* Benutzer erstellen + admin + (2x Kennwort eingeben) + Fertig
+* Konfiguration fertigstellen
