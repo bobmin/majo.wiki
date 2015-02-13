@@ -34,6 +34,14 @@ Anmeldung als "admin" und Assistent zur Desktop-Einrichtung durchlaufen. Über V
 
 Java 7
 ----
+* [Download JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html)
+* <tt>tar -xzvf jdk-7u75-linux-x64.tar.gz</tt>
+* <tt>sudo mv /home/admin/jdk1.7.0_75 /usr/java</tt>
+* <tt>sudo ln -s /usr/jdk1.7.0_75 /usr/java</tt>
 
 Hadoop 2.6
 ----
+* [Download HADOOP](https://hadoop.apache.org/releases.html)
+* <tt>tar -xzvf hadoop-2.6.0.tar.gz</tt>
+* <tt>sudo mv /home/admin/hadoop-2.6.0 /usr/java</tt>
+* <tt>sudo ln -s /usr/hadoop-2.6.0 /usr/hadoop</tt>
