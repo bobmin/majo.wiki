@@ -27,3 +27,10 @@ Festplatte wird erzeugt. Installationsmedium (DVD) einlegen. Virtuelle Maschine 
 * Konfiguration fertigstellen
 
 Anmeldung als "admin" und Assistent zur Desktop-Einrichtung durchlaufen. Über VirtualBox-Oberfläche die Installation der Gasterweiterung anstoßen/durchführen. Netzerk über Desktop (oben rechts) aktivieren.
+
+* Anwendungen/Hilfsprogramme/Terminal
+* <tt>su -</tt> + <tt>vim /etc/sodoers.d/admin
+
+/etc/sodoers.d/admin
+----
+    admin    ALL=(ALL)    ALL
