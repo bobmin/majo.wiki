@@ -1,5 +1,5 @@
 Welcome to the majo wiki!
 
-[http://daringfireball.net/projects/markdown/syntax](Hilfe Markup/Syntax)
+[Markup/Syntaxt](http://daringfireball.net/projects/markdown/syntax)
 
 [[Installation]]
