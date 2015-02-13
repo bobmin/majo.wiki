@@ -9,3 +9,10 @@ CentOS 7
 * D:\VirtualBox VMs\CentOS 7\CentOS_HDD.vdi + 8 GB + Erzeugen
 
 Festplatte wird erzeugt. Installationsmedium (DVD) einlegen. Virtuelle Maschine über VirtualBox-Oberfläche starten und optisches Laufwerk über erscheinenden Dialog zuordnen. Installation mit <tt>I</tt> auswählen und bestätigen. Installtion startet. 
+
+* Deutsch German + Weiter
+* Installationsziel + Fertig
+* Software-Auswahl + Server mit GUI + Fertig
+* Netzwerk & Hostname + Hostname: vboxmini01 + Fertig
+* Installation starten
+
