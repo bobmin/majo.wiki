@@ -1,1 +1,10 @@
-mal sehen...
+CentOS 7
+----
+* VirtualBox 4.2.18/Neu
+* Name: CentOS 7 + Typ: Linux + Version: Red Hat (64-Bit) + Weiter
+* 4096 MB + Weiter
+* Festplatte erzeugen + Erzeugen
+* VDI + Weiter
+* feste Größe + Weiter
+* D:\VirtualBox VMs\CentOS 7\CentOS_HDD.vdi + 8 GB + Erzeugen
+
