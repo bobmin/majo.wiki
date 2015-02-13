@@ -22,3 +22,4 @@ Festplatte wird erzeugt. Installationsmedium (DVD) einlegen. Virtuelle Maschine 
 * Root-Passwort + (2x Kennwort eingeben) + Fertig
 * Benutzer erstellen + admin + (2x Kennwort eingeben) + Fertig
 * Konfiguration fertigstellen
+* Neustart
