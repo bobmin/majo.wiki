@@ -25,3 +25,5 @@ Festplatte wird erzeugt. Installationsmedium (DVD) einlegen. Virtuelle Maschine 
 * Neustart (DVD wird aufgeworfen)
 * Lizenz Information + Lesen + Ich akzeptiere... + Fertig
 * Konfiguration fertigstellen
+
+Anmeldung als "admin" und Assistent zur Desktop-Einrichtung durchlaufen. Über VirtualBox-Oberfläche die Installation der Gasterweiterung anstoßen/durchführen.
