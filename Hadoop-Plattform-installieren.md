@@ -1,4 +1,4 @@
-<img src="https://github.com/bobmin/majo/blob/master/MajoDemo/src/images/Symbol-Stop.png" width="64px" align="middle" hspace="10px"> Aktualisierung auf VirtualBox 4.3.22 war nötig für die Gasterweiterungen vom CentOS 7.
+<img src="https://github.com/bobmin/majo/blob/master/MajoDemo/src/images/Symbol-Stop.png" width="64px" align="middle" hspace="10px"> Aktualisierung VirtualBox 4.3.22 nötig für Gasterweiterungen vom CentOS 7
 
 CentOS 7
 ----
