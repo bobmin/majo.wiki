@@ -4,4 +4,4 @@
 
 [[Hadoop-Plattform installieren]]
 
-[[Hadoop konfigurieren]]
+[[Hadoop-Projekt konfigurieren]]
