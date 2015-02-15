@@ -8,23 +8,19 @@ MajoDemo - First
 * user.email + xyz@demo.de
 * Add Entry...
 * user.name + bobmin
-* File/Import.../Git/Projects from Git
-* Next
-* Clone URI
-* Next
+* File/Import.../Git/Projects from Git + Next
+* Clone URI + Next
 * URI: https://github.com/bobmin/majo.git
 * User: xyz@demo.de
 * Password: #####
 * Store in Secure Store
 * Next, Next
-* Directory: D:\git\majo
-* Next
+* Directory: D:\git\majo + Next
 * A new master password... + Yes
 * Question 1 + Question 2 + OK
 * Import using the New Project wizard + Finish
 * Java Project + Next
-* Project name: MajoDemo + JavaSE-1.7
-* Finish
+* Project name: MajoDemo + JavaSE-1.7 + Finish
 
 JUNG
 ----
