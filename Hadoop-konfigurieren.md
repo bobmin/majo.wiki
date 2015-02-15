@@ -27,7 +27,7 @@ Hadoop starten
 
 Eclipse vorbereiten
 ----
-* unter `/usr/hadoop` folgende Dateien suchen und in gemeinsamen Ordner kopieren: hadoop-common-2.6.0.jar, hadoop-common-2.6.0-sources.jar, hadoop-mapreduce-client-core-2.6.0.jar, hadoop-mapreduce-client-core-2.6.0-sources.jar
+* unter `/usr/hadoop` folgende Dateien suchen und in gemeinsamen Ordner kopieren: `hadoop-common-2.6.0.jar`, `hadoop-common-2.6.0-sources.jar`, `hadoop-mapreduce-client-core-2.6.0.jar`, `hadoop-mapreduce-client-core-2.6.0-sources.jar`
 * im Eclipse: Window/Preferences/Java/Build Path/User Libraries/New...
 * User library name: Hadoop
 * Add External JARs...
