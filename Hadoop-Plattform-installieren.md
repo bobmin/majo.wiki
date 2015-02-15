@@ -1,8 +1,7 @@
-<img src="https://github.com/bobmin/majo/blob/master/MajoDemo/src/images/Symbol-Stop.png" width="64px" align="middle" hspace="10px"> Aktualisierung VirtualBox 4.3.22 nötig für Gasterweiterungen vom CentOS 7
-
 CentOS 7
 ----
 * VirtualBox 4.3.22/Neu
+* (Aktualisierung VirtualBox 4.3.22 nötig für Gasterweiterungen vom CentOS 7)
 * Name: CentOS 7 + Typ: Linux + Version: Red Hat (64-Bit) + Weiter
 * 4096 MB + Weiter
 * Festplatte erzeugen + Erzeugen
