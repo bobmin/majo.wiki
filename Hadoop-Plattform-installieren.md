@@ -27,11 +27,8 @@ Anmeldung als "admin" und Assistent zur Desktop-Einrichtung durchlaufen. Über V
 
 * Anwendungen/Hilfsprogramme/Terminal
 * <tt>su -</tt> + <tt>vim /etc/sodoers.d/admin
+* <tt>admin    ALL=(ALL)    ALL</tt>
 * <tt>yum update</tt>
-
-/etc/sodoers.d/admin
-----
-    admin    ALL=(ALL)    ALL
 
 Java 7
 ----
