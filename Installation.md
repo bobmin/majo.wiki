@@ -1,4 +1,4 @@
-[[Projekt einrichten]]
+[[JUNG-Projekt einrichten]]
 
 [[am Projekt mitarbeiten]]
 
