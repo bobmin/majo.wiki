@@ -23,12 +23,15 @@ Festplatte wird erzeugt. Installationsmedium (DVD) einlegen. Virtuelle Maschine 
 * Lizenz Information + Lesen + Ich akzeptiere... + Fertig
 * Konfiguration fertigstellen
 
-Anmeldung als "admin" und Assistent zur Desktop-Einrichtung durchlaufen. Über VirtualBox-Oberfläche die Installation der Gasterweiterung anstoßen/durchführen (siehe [hier](https://www.virtualbox.org/manual/ch04.html#idp54932560)). Netzerk über Desktop (oben rechts) aktivieren.
+Anmeldung als "admin" und Assistent zur Desktop-Einrichtung durchlaufen. Netzerk über Desktop (oben rechts) aktivieren.
 
 * Anwendungen/Hilfsprogramme/Terminal
 * <tt>su -</tt> + <tt>vim /etc/sodoers.d/admin
 * <tt>admin    ALL=(ALL)    ALL</tt>
+* <tt>yum install gcc kernel-devel</tt>
 * <tt>yum update</tt>
+
+Nach Aktualisierung Neustart durchführen. Über VirtualBox-Oberfläche die Installation der Gasterweiterung anstoßen/durchführen (siehe [hier](https://www.virtualbox.org/manual/ch04.html#idp54932560)).
 
 Java 7
 ----
