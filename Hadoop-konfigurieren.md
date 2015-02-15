@@ -1,4 +1,26 @@
+Grundlagen
+----
 * http://hadoop.apache.org/docs/r2.6.0/
 * http://glebche.appspot.com/static/hadoop-ecosystem/mapreduce-job-java.html
 * http://www.programering.com/a/MjMxQDNwATE.html
 * http://hortonworks.com/blog/install-hadoop-windows-hortonworks-data-platform-2-0/
+
+SSH-Login ohne Kennwort
+----
+Als "admin" am CentOS 7 anmelden.
+
+* Anwendungen/Hilfsprogramme/Terminal
+* <tt>ssh-keygen -t dsa -P '' -f ~/.ssh/id_dsa</tt>
+* <tt>cat ~/.ssh/id_dsa.pub >> ~/.ssh/authorized_keys</tt>
+* <tt>chmod 700 ~/.ssh</tt>
+* <tt>chmod 600 ~/.ssh/authorized_keys</tt>
+* ([weitere Details: SecuringSSH](http://wiki.centos.org/HowTos/Network/SecuringSSH))
+
+Hadoop starten
+----
+* <tt>cd /usr/hadoop</tt>
+* <tt>./sbin/start-dfs.sh</tt> (später mit <tt>./sbin/stop-dfs.sh</tt> beenden)
+* einmal <tt>./bin/hdfs namenode -format</tt> ausführen
+* <tt>./bin/hdfs dfs -mkdir /user</tt>
+* <tt>./bin/hdfs dfs -mkdir /user/majo</tt>
+* mit <tt>./bin/hdfs dfs -ls /</tt> die Verzeichnisanlage kontrollieren
