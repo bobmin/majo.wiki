@@ -37,4 +37,8 @@ Eclipse vorbereiten
 
 Projekt anlegen
 ----
-* [MajoMapReduce](https://github.com/bobmin/majo)
+* Window/Open Perspective/Other...
+* Git Repository Exploring + OK
+* `majo` in Git Repositories wählen + Import Projects... (über Kontextmenü)
+* Import existing Projects + Next
+* [MajoMapReduce](https://github.com/bobmin/majo) auswählen + Finish
