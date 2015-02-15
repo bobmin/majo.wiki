@@ -4,6 +4,8 @@ Grundlagen
 * http://glebche.appspot.com/static/hadoop-ecosystem/mapreduce-job-java.html
 * http://www.programering.com/a/MjMxQDNwATE.html
 * http://hortonworks.com/blog/install-hadoop-windows-hortonworks-data-platform-2-0/
+* https://www.youtube.com/watch?v=VhxWig96dME&list=PLlGrh3fvMCMdihBMYL5_jIX2QsepUzDu2
+* http://java.dzone.com/articles/how-setup-development
 
 SSH-Login ohne Kennwort
 ----
