@@ -34,3 +34,7 @@ Eclipse vorbereiten
 * hadoop-common + hadoop-mapreduce-client-core hinzufügen (ohne "sources")
 * neue Einträge öffnen + "Source attachment" wählen + Edit...
 * External location + External File... 
+
+Projekt anlegen
+----
+* [MajoMapReduce](https://github.com/bobmin/majo)
