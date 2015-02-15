@@ -39,3 +39,16 @@ MajoDemo - Share
 * Git + Next
 * Repository: majo - D:\git\majo\.git
 * Finish
+
+Weitere Entwickler über [GitHub/Settings](https://github.com/bobmin/majo/settings/collaboration) dem Projekt hinzufügen.
+
+* bobmin/majo + Settings
+* Collaborators + username + add collaborator
+
+MajoDemo - Import
+----
+* Window/Open Perspective/Other...
+* Git + OK
+* Clone a Git repository
+* URI + https://github.com/bobmin/majo.git + user user@email.de + password #### + Next + Next
+* Directory D:\git\majo + import all existing Eclipse projects after clone finishes + Finish
