@@ -24,3 +24,13 @@ Hadoop starten
 * <tt>./bin/hdfs dfs -mkdir /user</tt>
 * <tt>./bin/hdfs dfs -mkdir /user/majo</tt>
 * mit <tt>./bin/hdfs dfs -ls /</tt> die Verzeichnisanlage kontrollieren
+
+Eclipse vorbereiten
+----
+* unter `/usr/hadoop` folgende Dateien suchen und in gemeinsamen Ordner kopieren: hadoop-common-2.6.0.jar, hadoop-common-2.6.0-sources.jar, hadoop-mapreduce-client-core-2.6.0.jar, hadoop-mapreduce-client-core-2.6.0-sources.jar
+* im Eclipse: Window/Preferences/Java/Build Path/User Libraries/New...
+* User library name: Hadoop
+* Add External JARs...
+* hadoop-common + hadoop-mapreduce-client-core hinzufügen (ohne "sources")
+* neue Einträge öffnen + "Source attachment" wählen + Edit...
+* External location + External File... 
