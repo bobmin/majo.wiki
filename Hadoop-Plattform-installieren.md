@@ -46,3 +46,19 @@ Hadoop 2.6
 * <tt>tar -xzvf hadoop-2.6.0.tar.gz</tt>
 * <tt>sudo mv /home/admin/hadoop-2.6.0 /usr/java</tt>
 * <tt>sudo ln -s /usr/hadoop-2.6.0 /usr/hadoop</tt>
+
+Plattform klonen
+----
+
+VBoxMini01 (siehe oben) kann vervielfacht werden. Schritt 1 ist der Export.
+
+* VirtualBox 4.3.22/virtuelle Machine/Kontext/Klonen
+* "Zuweisen neuer MacAdresse" + umbennen VBoxMini "X" + weiter
+* vollständiger Klon + weiter
+* alles + klonen
+
+Exportierte Maschine kann importiert werden. Auf korrekte/unterschiedliche Einstellungen achten (z.B. MAC-Adresse).
+
+* VirtualBox 4.3.22/Maschine/Hinzufügen...
+* Pfad zur VBOX-Datei angeben + OK
+* Netzwerkadapter ändern + OK
